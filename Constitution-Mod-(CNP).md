@@ -1,4 +1,3 @@
-# Constitution Mod (CNP)
 The Constitution Mod is a forge server-side only permissions mod similar to PermissionsEx/GroupManager plugins.
 This permissions mod focuses on cohesive player/user information collection, presentation and also management.
 Informative tooltips reveal player/user/Group data within the chat, meant for administrative monitoring/action.
