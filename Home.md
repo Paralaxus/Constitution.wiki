@@ -1,4 +1,4 @@
-# Constitution Mod (CNP)
+# Constitution Mod (CNP) https://www.curseforge.com/minecraft/mc-mods/constitution
 The Constitution Mod is a forge server-side only permissions mod similar to PermissionsEx/GroupManager plugins.
 This permissions mod focuses on cohesive player/user information collection, presentation and also management.
 Informative tooltips reveal player/user/Group data within the chat, meant for administrative monitoring/action.
@@ -15,7 +15,7 @@ In such a scenario, feel free to use the issues tab to submit a Mod Compatabilit
 You can download the latest, updated versions of the mod on CurseForge.
 Issues page: https://github.com/Andrew2070/Constitution/issues
 Discord Server: https://discord.gg/p6Vsdqq
-CurseForge Link: (soon!)
+CurseForge Link: https://www.curseforge.com/minecraft/mc-mods/constitution
 
 # Help / Suggestions / Misc
 In the event issues arise with the Constitution Mod, (as no project can be guaranteed 100% bug free) please check your local files before proceeding. Wrongful editing of configuration files, chaotic usage of in-game features, or including other permissions mods may cause crashes or unwanted issues. While CNP is designed to be user friendly, we cannot control how or what you do with our files. Kindly, troubleshoot first, then ask for help.
