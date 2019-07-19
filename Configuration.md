@@ -1,5 +1,5 @@
 # Configuration File
-```json
+```cfg
 # Configuration file
 
 banmanager {
