@@ -24,7 +24,7 @@ Command: /cnp user perm add <user> <node>
       "constitution.cmd",
       "constitution.cmd.perm",
       "constitution.cmd.perm.user",
-      "constitution.cmd.perm.user.add",
+      "constitution.cmd.perm.user.add"
     ]
 ```
 ## Notice To Other Mod Developers:
