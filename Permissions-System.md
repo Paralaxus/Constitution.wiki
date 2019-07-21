@@ -24,7 +24,10 @@ Command: /cnp user perm add <user> <node>
       "constitution.cmd",
       "constitution.cmd.perm",
       "constitution.cmd.perm.user",
-      "constitution.cmd.perm.user.add"
+      "constitution.cmd.perm.user.perm.
+      "constitution.cmd.perm.user.perm.add"
+##This Gives Access to: /cnp + /cnp user + /cnp user perm + /cnp user perm add <user> <node>
+##Reaching The Target Command Node (/cnp user perm add) Requires All Its Parent Nodes To Be Listed. 
     ]
 ```
 
