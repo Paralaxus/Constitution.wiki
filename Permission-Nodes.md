@@ -4,6 +4,7 @@
 
 ## Permission Command Nodes:
 **_[All Permission Nodes Come with - (exception) and * (all) support]_**
+** Please Read The Permissions System Page For Detailed Information On Assigning Permission Nodes.
 ***
 
 > Node:
