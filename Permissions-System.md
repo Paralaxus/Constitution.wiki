@@ -27,6 +27,18 @@ Command: /cnp user perm add <user> <node>
       "constitution.cmd.perm.user.add"
     ]
 ```
+
+Minecraft Vanilla Command Permissions look like this:
+```json
+"Permissions": [
+      "command.help",
+      "command.op",
+      "command.gamemode",
+      "command.time",
+    ]
+```
+
+
 ## Notice To Other Mod Developers:
 CNP was built not to be depended on through conventional means (declaring as a dependency).
 We have an automated system to register nodes declared in the Groups.json or Users.json files.
